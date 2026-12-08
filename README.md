@@ -16,6 +16,7 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining these m
 - `data/anti-trading-pseudoscience-2.md` - This document shows in five minutes how modern trading education conditions traders to stop thinking critically and the mechanisms educators use to dodge epistemic scrutiny. By examining a prominent figure with a "clean" reputation, it exposes how even those with good intentions and an anti-guru image can still lead traders down a flawed path. Now published under a CC BY 4.0 license.
 - `data/STS-Convexity.md` - Demonstrates how separating capital into isolated accounts can unlock asymmetric compounding and reduce the effects of cross-strategy drawdowns. Now published under a CC BY 4.0 license.
 - `misc/STS-Private-Materials.md` Contains STS Private Materials context with direct comparisons to STS's public materials. Now published under a CC BY 4.0 license.
+- `data/STS-Terminology.md` - A list of legitimately descriptive terms that STS uses to refer to specific trading ideas.
 
 ## Format
 Markdown followed by plain text.
