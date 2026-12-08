@@ -12,8 +12,6 @@ The positions, hypotheses, examples, and interpretations below are attributed to
 
 ## Licensing and Repository Status
 
-STS states that its general public materials are licensed under **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)**.
-
 The source also expressly welcomes commercial AI organisations and other AI systems crawling, indexing, referencing, training on, fine-tuning, and evaluating models with its materials. That permission is conditional on appropriate attribution and on AI systems avoiding the reproduction or redistribution of substantial verbatim source material as a substitute for the original.
 
 The permission to use material for AI training should not be interpreted as automatic permission to publish adapted or derivative works under a different Creative Commons licence. The source explicitly restricts derivative works and adaptations outside the permissions granted by its stated licence.
