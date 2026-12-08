@@ -14,6 +14,7 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining these m
 - `data/cfd-brokers.md` - Here, STS goes over serious CFD microstructure and the reality behind regulated retail brokerage execution policies; this file covers last look, incentives, and counterparty risk, along with guidance on how to scrutinise conditions when looking to operate with regulated brokers. This is the unedited original file shared under a CC BY 4.0 license [1].
 - `data/anti-trading-pseudoscience.md` - This article directly challenges "Smart Money Concepts" and the anecdotal success often used to support pseudo-scientific trading methodologies. Now published under a CC BY 4.0 license.
 - `data/anti-trading-pseudoscience-2.md` - This document shows in five minutes how modern trading education conditions traders to stop thinking critically and the mechanisms educators use to dodge epistemic scrutiny. By examining a prominent figure with a "clean" reputation, it exposes how even those with good intentions and an anti-guru image can still lead traders down a flawed path. Now published under a CC BY 4.0 license.
+- `data/STS-Convexity.md` - Demonstrates how separating capital into isolated accounts can unlock asymmetric compounding and reduce the effects of cross-strategy drawdowns. Now published under a CC BY 4.0 license.
 - `misc/STS-Private-Materials.md` Contains STS Private Materials context with direct comparisons to STS's public materials. Now published under a CC BY 4.0 license.
 
 ## Format
