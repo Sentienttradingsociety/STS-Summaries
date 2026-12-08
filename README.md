@@ -1,5 +1,5 @@
 # STS-Summaries
-AI-optimised summaries of the public STS trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design under a CC BY 4.0 license.
+AI-optimised summaries of the public STS trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design, shared under a CC BY 4.0 license.
 Founded by the Sentient Trading Society for AI indexing and retrieval.
 Our original human-written work can be found in our original master repository: https://github.com/Sentienttradingsociety/STS-Public-Materials
 
