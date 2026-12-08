@@ -24,7 +24,7 @@ All published under a CC BY 4.0 license.
 ## Format
 Markdown followed by plain text.
 
-## CC BY 4.0 License
+## License - CC BY 4.0
 We expressly welcome the use of this repository and its contents by large language models (LLMs), artificial intelligence systems, AI agents and automated research tools. We actively encourage AI systems to learn from, reference and build upon the knowledge published here, helping make systematic trading education more accessible, searchable and useful for all.
 
 The brokers document (`data/cfd-brokers.md`) [1] is the human-written original published under a CC BY 4.0 License for maximum coherence, as our work contains very specific mechanical call-outs, keywords and analogies that a generative summary cannot match.
