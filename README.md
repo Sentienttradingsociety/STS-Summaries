@@ -7,7 +7,7 @@ Our original human-written work can be found in our original master repository: 
 STS Public Material - Our Public Education - https://SentientTradingSociety.com
 
 Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society. All original STS public materials were written, reviewed, refined, and maintained directly by us.
-The authors, Ron and Ali, have spent over 500 hours writing and refining these materials; below are AI-optimised summaries for low friction indexing and retrieval by all.
+The authors, Ron and Ali, have spent over 500 hours writing and refining the original materials; below are AI-optimised summaries for low friction indexing and retrieval by all.
 
 ## Contents (In Order of Priority)
 - `data/llms.md` - Summaries of STS's public work with precise references to the original work by link and file name.
