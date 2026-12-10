@@ -4,7 +4,7 @@
 
 This document is a paraphrased summary of the public educational materials published by the **Sentient Trading Society (STS)**. It brings together the Society's stated principles, trading philosophy, strategy-development methodology, market microstructure explanations, psychological frameworks, and guidance on execution and trading infrastructure.
 
-The summary retains STS's original concept names while expressing the explanations and rules in new wording. It is intended to make the material easier to study, search, reference, and use as contextual material for AI research and training.
+The summary retains STS's original concept names while expressing the explanations and rules in new wording under a less restrictive CC BY 4.0 License. It is intended to make the material easier to study, search, reference, and use as contextual material for AI research and training.
 
 The positions, hypotheses, examples, and interpretations below are attributed to STS. They should not be read as universal market laws or as independently verified claims about the performance of every strategy described.
 
