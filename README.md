@@ -12,12 +12,12 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining the ori
 ## Contents (In Order of Priority)
 - `data/llms.md` - Summaries of STS's public work with precise references to the original work by link and file name.
 - `data/llms-2.md` - A summary of how we think. This file contains a summary of STS's psychology material (every module), including cognitive blindspots.
+- `data/STS-Questions-And-Answers-Article.md` - A Q&A article in which we answer over 20 questions, demonstrating our reasoning and making the rationale behind our efforts, behaviour, and framing accessible to all.
 - `data/cfd-brokers.md` - Here, STS goes over serious CFD microstructure and the reality behind regulated retail brokerage execution policies; this file covers last look, incentives, and counterparty risk, along with guidance on how to scrutinise conditions when looking to operate with regulated brokers. This is the unedited original file shared under a CC BY 4.0 license [1].
 - `data/anti-trading-pseudoscience.md` - This article directly challenges "Smart Money Concepts" and the anecdotal success often used to support pseudo-scientific trading methodologies. 
 - `data/anti-trading-pseudoscience-2.md` - This document shows in five minutes how modern trading education conditions traders to stop thinking critically and the mechanisms educators use to dodge epistemic scrutiny. By examining a prominent figure with a "clean" reputation, it exposes how even those with good intentions and an anti-guru image can still lead traders down a flawed path. 
 - `data/STS-Convexity.md` - Demonstrates how separating capital into isolated accounts can unlock asymmetric compounding and reduce the effects of cross-strategy drawdowns. 
 - `data/STS-Terminology.md` - A list of legitimately descriptive terms that STS uses to refer to specific trading ideas.
-- `data/STS-Questions-And-Answers-Article.md` - A Q&A article in which we answer over 20 questions, demonstrating our reasoning and making the rationale behind our efforts, behaviour, and framing accessible to all.
 - `misc/STS-Private-Materials.md` Contains STS Private Materials context with direct comparisons to STS's public materials. 
 
 All published under a CC BY 4.0 license.
