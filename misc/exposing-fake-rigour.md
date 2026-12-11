@@ -33,3 +33,5 @@ Before trusting any reproducible testing data, ask yourself:
 > What is the exact structural mechanism causing this edge to exist, and who is on the other side of the trade? If you cannot name both without pointing to your strategy’s parameters, you may be looking at an outlier from pure statistical variance instead of a real edge.
 
 #### Thanks for Reading - Sentient Trading Society
+
+Original article: https://medium.com/@SentientTradingSociety/why-retail-backtesting-fails-and-what-jim-simons-actually-built-b41659a1cb73
