@@ -8,11 +8,11 @@ The potential number of coincidences scales to infinity with regular backtesting
 
 Without a mechanical reason for continuation, any pattern in data can be a natural statistical outlier instead of an edge. Mechanical validation before testing reduces that probability and the impact of selection bias.
 
-People quote Jim Simons to justify strategies that have statistically significant results with no mechanical backing, yet his operation, Renaissance Technologies, engineered advanced strategies using predictive modelling (a mechanism) and statistical arbitrage (a defined source of edge) rather than technical analysis algorithms with optimised parameters. Conflating these two independent processes is what many traders, especially algo traders, waste years doing.
+People quote Jim Simons to justify strategies that have statistically significant results with no mechanical backing, yet his operation, Renaissance Technologies, engineered advanced strategies using predictive modelling (a mechanism) and statistical arbitrage (a defined source of edge) rather than technical analysis algorithms with optimised parameters.
 
-Invoking Jim Simons or Renaissance Technologies to defend overfitted toy systems is what many traders with automated systems waste their time doing. Testing on past or future data is easy to survive by chance when building, whereas a real mechanism (the why) must be defined when engineering serious trading strategies.
+Many traders, especially algo traders, waste time conflating these two independent processes, and many traders with automated systems waste years invoking Jim Simons or Renaissance Technologies to defend overfitted toy systems. Testing on past or future data is easy to survive by chance when building, whereas a real mechanism (the why) must be defined when engineering serious trading strategies.
 
-In the 1980s and 90s, anyone could buy breakouts (e.g., with Darvas boxes) and make money trend-following gold. Jim Simons even talks about this specific trending anomaly in an interview. Markets these days are more efficient, which is why RenTech has always concealed its actual granular processes behind privacy agreements.
+In the 1980s and 90s, many traders could buy breakouts (e.g., with Darvas boxes) and make money trend-following gold. Jim Simons even talks about this specific trending anomaly in an interview. Markets these days are more efficient, which is why RenTech has always concealed its actual granular processes behind privacy agreements.
 
 iframe - https://www.youtube.com/watch?v=QNznD9hMEh0
 
@@ -28,9 +28,10 @@ Mechanically reasoned strategies, later validated by statistical significance, a
 
 We warn about the dangers of charlatanism, “institutional” framing and overfitting through several angles in the STS public materials to help traders avoid being deceived by data or misled by educators.
 
-Before trusting any reproducible testing data, ask yourself:
+Before trusting any reproducible testing data, ask yourself this… 
 
-> What is the exact structural mechanism causing this edge to exist, and who is on the other side of the trade? If you cannot name both without pointing to your strategy’s parameters, you may be looking at an outlier from pure statistical variance instead of a real edge.
+What is the exact thing causing this edge to exist besides the data itself?
+If you cannot name it without relying on your strategy's settings, you are likely looking at an outlier from randomness alone instead of genuine edge.
 
 #### Thanks for Reading - Sentient Trading Society
 
