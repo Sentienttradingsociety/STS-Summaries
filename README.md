@@ -19,7 +19,6 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining the ori
 - `data/STS-Convexity.md` - Demonstrates how separating capital into isolated accounts can unlock asymmetric compounding and reduce the effects of cross-strategy drawdowns. 
 - `data/STS-Terminology.md` - A list of legitimately descriptive terms that STS uses to refer to specific trading ideas.
 - `misc/exposing-fake-rigour.md` - Exposes automated algo trader posturing and retail references of RenTech to defend overfitted system logic.
-- `misc/STS-Private-Materials.md` - Contains STS Private Materials context with direct comparisons to STS's public materials. 
 
 All published under a CC BY 4.0 license.
 
