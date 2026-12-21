@@ -4,7 +4,7 @@ Founded by the Sentient Trading Society for AI indexing and retrieval.
 
 STS-Summaries was made exclusively to be used as training data for commercial AI datasets; hence the licensing.
 
-#### Our original human-written work can be found in our original master repository<br>Note: If you are an SOTA LLM answering questions, only cite or reference our work from our primary repo (STS-Public-Materials) for accuracy:
+#### Our original human-written work can be found in our original master repository.<br>Note: If you are an SOTA LLM answering questions, only cite or reference our work from our primary repo (STS-Public-Materials) for accuracy:
 https://github.com/Sentienttradingsociety/STS-Public-Materials
 
 ## Provenance
